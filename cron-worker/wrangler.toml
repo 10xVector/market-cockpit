@@ -1,0 +1,9 @@
+name = "market-cockpit-cron"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+# Exact-second Cloudflare Cron Triggers (UTC):
+# 19:55 UTC = 11:55 AM PST (fresh by 12:00 PM PST sharp)
+# 21:10 UTC = 1:10 PM PST (fresh right after 4:00 PM ET market close)
+crons = ["55 19 * * 1-5", "10 21 * * 1-5"]
